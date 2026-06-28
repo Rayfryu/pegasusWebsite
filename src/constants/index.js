@@ -23,6 +23,8 @@ import {
   protopie,
   raindrop,
   recording01,
+  benefitIcon5,
+  benefitIcon6,
   recording03,
   roadmap1,
   roadmap2,
@@ -39,22 +41,22 @@ import {
 export const navigation = [
   {
     id: "0",
-    title: "Features",
+    title: "Layanan",
     url: "#features",
   },
   {
     id: "1",
-    title: "Pricing",
+    title: "harga",
     url: "#pricing",
   },
   {
     id: "2",
-    title: "How to use",
+    title: "keutamaan",
     url: "#how-to-use",
   },
   {
     id: "3",
-    title: "Roadmap",
+    title: "Team",
     url: "#roadmap",
   },
   {
@@ -78,9 +80,9 @@ export const notificationImages = [notification4, notification3, notification2];
 export const companyLogos = [yourlogo, yourlogo, yourlogo, yourlogo, yourlogo];
 
 export const brainwaveServices = [
-  "Photo generating",
-  "Photo enhance",
-  "Seamless Integration",
+  "Designing solutions around real user needs.",
+  "Building products based on user problems, not assumptions.",
+  "Listening to users, iterating based on feedback.",
 ];
 
 export const brainwaveServicesIcons = [
@@ -193,7 +195,7 @@ export const collabApps = [
     id: "6",
     title: "Framer",
     icon: framer,
-    width: 26,
+    width: 35,
     height: 34,
   },
   {
@@ -208,52 +210,53 @@ export const collabApps = [
 export const pricing = [
   {
     id: "0",
-    title: "Basic",
-    description: "AI chatbot, personalized recommendations",
-    price: "0",
+    title: "3d Modelling",
+    description: "Providing services to create 3D-based models or content",
+    price: "Click Button",
     features: [
-      "An AI chatbot that can understand your queries",
-      "Personalized recommendations based on your preferences",
-      "Ability to explore the app and its features without any cost",
+      "File 3D final (.blend / .fbx / .glb / .obj)",
+      "Preview render (PNG/JPG, resolusi jelas)",
+      "Optimized mesh (low-poly / mid-poly as needed)",
     ],
   },
   {
     id: "1",
-    title: "Premium",
-    description: "Advanced AI chatbot, priority support, analytics dashboard",
-    price: "9.99",
+    title: "Website Development",
+    description: "Providing web-based website and application development services tailored to user needs.",
+    price: "Click Button",
     features: [
-      "An advanced AI chatbot that can understand complex queries",
-      "An analytics dashboard to track your conversations",
-      "Priority support to solve issues quickly",
+      "Website is ready to go online for users to use",
+      "Responsive (HP, tablet, laptop)",
+      "Basic SEO ready (title, meta, heading structure)",
     ],
   },
   {
     id: "2",
-    title: "Enterprise",
-    description: "Custom AI chatbot, advanced analytics, dedicated account",
-    price: null,
+    title: "Ui Ux Design",
+    description: "Providing website and application design services tailored to user needs.",
+    price: "Click Button",
     features: [
-      "An AI chatbot that can understand your queries",
-      "Personalized recommendations based on your preferences",
-      "Ability to explore the app and its features without any cost",
+      "Information architecture (page structure and content)",
+      "Wireframes (low/mid fidelity)",
+      "User flow",
     ],
   },
+  
 ];
 
 export const benefits = [
   {
     id: "0",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Website development",
+    text: "Membangun website modern yang cepat, responsif, dan dirancang untuk kebutuhan bisnis Anda.",
     backgroundUrl: "./src/assets/benefits/card-1.svg",
     iconUrl: benefitIcon1,
     imageUrl: benefitImage2,
   },
   {
     id: "1",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "Mobile app development",
+    text: "Mengembangkan aplikasi mobile yang stabil, intuitif, dan siap digunakan di berbagai perangkat.",
     backgroundUrl: "./src/assets/benefits/card-2.svg",
     iconUrl: benefitIcon2,
     imageUrl: benefitImage2,
@@ -261,16 +264,16 @@ export const benefits = [
   },
   {
     id: "2",
-    title: "Connect everywhere",
-    text: "Connect with the AI chatbot from anywhere, on any device, making it more accessible and convenient.",
+    title: "3D modelling",
+    text: "Menyediakan model 3D detail dan realistis untuk kebutuhan visualisasi, presentasi, atau produk digital.",
     backgroundUrl: "./src/assets/benefits/card-3.svg",
     iconUrl: benefitIcon3,
     imageUrl: benefitImage2,
   },
   {
     id: "3",
-    title: "Fast responding",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "UI/UX design",
+    text: "Merancang pengalaman pengguna yang nyaman, estetis, dan mudah digunakan untuk meningkatkan konversi.",
     backgroundUrl: "./src/assets/benefits/card-4.svg",
     iconUrl: benefitIcon4,
     imageUrl: benefitImage2,
@@ -278,51 +281,29 @@ export const benefits = [
   },
   {
     id: "4",
-    title: "Ask anything",
-    text: "Lets users quickly find answers to their questions without having to search through multiple sources.",
+    title: "Photography and Videography",
+    text: "Mendesain arsitektur sistem yang scalable, aman, dan efisien sesuai kebutuhan bisnis jangka panjang.",
     backgroundUrl: "./src/assets/benefits/card-5.svg",
-    iconUrl: benefitIcon1,
+    iconUrl: benefitIcon5,
     imageUrl: benefitImage2,
   },
   {
     id: "5",
-    title: "Improve everyday",
-    text: "The app uses natural language processing to understand user queries and provide accurate and relevant responses.",
+    title: "IT consultation",
+    text: "Memberikan konsultasi teknologi untuk memilih solusi terbaik dan strategi digital yang tepat.",
     backgroundUrl: "./src/assets/benefits/card-6.svg",
-    iconUrl: benefitIcon2,
+    iconUrl: benefitIcon6,
     imageUrl: benefitImage2,
   },
 ];
 
+
 export const socials = [
-  {
-    id: "0",
-    title: "Discord",
-    iconUrl: discordBlack,
-    url: "#",
-  },
-  {
-    id: "1",
-    title: "Twitter",
-    iconUrl: twitter,
-    url: "#",
-  },
+ 
   {
     id: "2",
     title: "Instagram",
     iconUrl: instagram,
-    url: "#",
-  },
-  {
-    id: "3",
-    title: "Telegram",
-    iconUrl: telegram,
-    url: "#",
-  },
-  {
-    id: "4",
-    title: "Facebook",
-    iconUrl: facebook,
-    url: "#",
+    url: "https://www.instagram.com/pegasushtml/?utm_source=ig_web_button_share_sheet",
   },
 ];

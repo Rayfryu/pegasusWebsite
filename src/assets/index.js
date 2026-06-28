@@ -1,14 +1,14 @@
-import brainwave from "./brainwave.svg";
+import brainwave from "./pga-removebg-preview.png";
 import check from "./check.svg";
-import brainwaveSymbol from "./brainwave-symbol.svg";
-import brainwaveWhiteSymbol from "./brainwave-symbol-white.svg";
+import brainwaveSymbol from "./logoHead.png";
+import brainwaveWhiteSymbol from "./logo.png";
 import play from "./play.svg";
 import gradient from "./gradient.png";
 import smallSphere from "./4-small.png";
 import grid from "./grid.png";
 import check2 from "./check-02.svg";
 import loading1 from "./loading-01.svg";
-import yourlogo from "./yourlogo.svg";
+import yourlogo from "./pg.png";
 import homeSmile from "./home-smile.svg";
 import file02 from "./file-02.svg";
 import searchMd from "./search-md.svg";
@@ -24,21 +24,22 @@ import background from "./background.jpg";
 import curve from "./hero/curve.png";
 import robot from "./hero/robot.jpg";
 import heroBackground from "./hero/hero-background.jpg";
+import pegasus from "./hero/pegasus.jpg";
 
 import curve1 from "./collaboration/curve-1.svg";
 import curve2 from "./collaboration/curve-2.svg";
 import discord from "./collaboration/discord.png";
 import figma from "./collaboration/figma.png";
-import framer from "./collaboration/framer.png";
+import framer from "./collaboration/flutter.png";
 import notion from "./collaboration/notion.png";
 import photoshop from "./collaboration/photoshop.png";
-import protopie from "./collaboration/protopie.png";
-import raindrop from "./collaboration/raindrop.png";
-import slack from "./collaboration/slack.png";
+import protopie from "./collaboration/laravel.png";
+import raindrop from "./collaboration/blender.png";
+import slack from "./collaboration/react.png";
 
-import service1 from "./services/service-1.png";
+import service1 from "./services/cos.png";
 import service2 from "./services/service-2.png";
-import service3 from "./services/service-3.png";
+import service3 from "./services/tiga.jfif";
 
 import lines from "./pricing/lines.svg";
 import stars from "./pricing/stars.svg";
@@ -63,10 +64,12 @@ import benefitCard3 from "./benefits/card-3.svg";
 import benefitCard4 from "./benefits/card-4.svg";
 import benefitCard5 from "./benefits/card-5.svg";
 import benefitCard6 from "./benefits/card-6.svg";
-import benefitIcon1 from "./benefits/icon-1.svg";
-import benefitIcon2 from "./benefits/icon-2.svg";
-import benefitIcon3 from "./benefits/icon-3.svg";
-import benefitIcon4 from "./benefits/icon-4.svg";
+import benefitIcon1 from "./benefits/wb.svg";
+import benefitIcon2 from "./benefits/mobile.svg";
+import benefitIcon3 from "./benefits/blender.svg";
+import benefitIcon4 from "./benefits/fg.svg";
+import benefitIcon5 from "./benefits/kamera.svg";
+import benefitIcon6 from "./benefits/Consultation.svg";
 import benefitImage2 from "./benefits/image-2.png";
 
 import discordBlack from "./socials/discord.svg";
@@ -85,12 +88,15 @@ export {
   play,
   gradient,
   smallSphere,
+  benefitIcon6,
   grid,
   yourlogo,
   homeSmile,
+  pegasus,
   file02,
   searchMd,
   plusSquare,
+  benefitIcon5,
   recording03,
   recording01,
   disc02,

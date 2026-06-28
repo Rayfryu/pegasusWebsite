@@ -19,8 +19,8 @@ const PricingList = () => {
           <div className="flex items-center h-[5.5rem] mb-6">
             {item.price && (
               <>
-                <div className="h3">$</div>
-                <div className="text-[5.5rem] leading-none font-bold">
+                {/* <div className="h3">RP</div> */}
+                <div className="text-[2.5rem] leading-none font-bold">
                   {item.price}
                 </div>
               </>
